@@ -57,5 +57,13 @@ OPENED UP
 <img width="1917" height="976" alt="image" src="https://github.com/user-attachments/assets/7caf896c-be21-4493-855c-e89391fc8592" />
 
 WIRING DIAGRAM
-<img width="1010" height="712" alt="image" src="https://github.com/user-attachments/assets/42254206-8574-4d8e-8ccd-f23e952750a4" />
+<img width="1010" height="712" alt="image" src="https://github.com/user-attachments/assets/42254206-8574-4d8e-8ccd-f23e952750a4" 
+
+PCB DESIGN
+<img width="318" height="222" alt="image" src="https://github.com/user-attachments/assets/9b179d2c-3449-48f1-9783-90f8af906cf5" />
+
+VISUAL SCHEMATICS
+<img width="509" height="345" alt="image" src="https://github.com/user-attachments/assets/b52e4f73-1232-4e71-be12-f62ee1303df6" />
+
+
 
