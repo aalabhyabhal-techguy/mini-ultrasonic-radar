@@ -47,22 +47,42 @@ This project detects nearby objects and estimates their distance and direction u
 
 HERE ARE SOME IMAGES OF THE LENGTHY BUILD
 
+
+
+
 FINAL PRODUCT✨
+
+
 <img width="1200" height="1600" alt="WhatsApp Image 2026-10-14 at 17 53 02" src="https://github.com/user-attachments/assets/d4991838-7847-4207-8f0e-edc1ee2d2982" />
 
+
 FACED POWER ISSUES HERE
+
+
 <img width="899" height="1599" alt="IMG-20261010-WA0002" src="https://github.com/user-attachments/assets/de90bf1a-7125-47ed-8dac-8c36d0f341a5" />
 
+
 OPENED UP
+
+
 <img width="1917" height="976" alt="image" src="https://github.com/user-attachments/assets/7caf896c-be21-4493-855c-e89391fc8592" />
 
+
 WIRING DIAGRAM
-<img width="1010" height="712" alt="image" src="https://github.com/user-attachments/assets/42254206-8574-4d8e-8ccd-f23e952750a4" 
+
+
+<img width="665" height="465" alt="image" src="https://github.com/user-attachments/assets/c8cab14d-6f84-4031-93f9-a9fe438dfbf5" />
+
 
 PCB DESIGN
+
+
 <img width="318" height="222" alt="image" src="https://github.com/user-attachments/assets/9b179d2c-3449-48f1-9783-90f8af906cf5" />
 
+
 VISUAL SCHEMATICS
+
+
 <img width="509" height="345" alt="image" src="https://github.com/user-attachments/assets/b52e4f73-1232-4e71-be12-f62ee1303df6" />
 
 
